@@ -2,7 +2,7 @@
 
 All notable changes to this project will be documented in this file.
 
-## [v2.0.1] - 2026-07-28
+## [v2.0.1] - 2026-12-25
 
 ### Fixed
 - BoatMass.Update had been updated to BoatMass.FixedUpdate in update 1.07 which caused a patch to fail as it was targeting BoatMass.Update. That has been fixed.
