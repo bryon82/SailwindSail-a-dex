@@ -186,7 +186,7 @@ namespace sailadex
         private class BoatMassPatches
         {
             [HarmonyPostfix]
-            [HarmonyPatch("Update")]
+            [HarmonyPatch("FixedUpdate")]
             public static void UpdatePatch()
             {
                 if (statsUIEnabled.Value && GameState.currentBoat != null)
